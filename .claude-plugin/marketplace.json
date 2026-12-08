@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "screvi",
+  "description": "Official Screvi plugins for Claude Code: your book highlights, saved articles and notes.",
+  "owner": {
+    "name": "Screvi",
+    "url": "https://screvi.com"
+  },
+  "plugins": [
+    {
+      "name": "screvi",
+      "source": "./plugins/screvi",
+      "description": "Search, review and organize your reading highlights, saved articles, notes and tags from Kindle, Kobo, Apple Books, the web and more.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "tags": ["mcp", "reading", "highlights", "kindle", "notes", "knowledge-management", "read-it-later"]
+    }
+  ]
+}

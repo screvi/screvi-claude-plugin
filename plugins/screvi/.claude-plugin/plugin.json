@@ -1,0 +1,10 @@
+{
+  "name": "screvi",
+  "version": "1.0.0",
+  "description": "Search, review and organize your reading highlights, saved articles, notes and tags.",
+  "author": { "name": "Screvi", "url": "https://screvi.com" },
+  "homepage": "https://screvi.com/mcp",
+  "repository": "https://github.com/screvi/screvi-claude-plugin",
+  "license": "MIT",
+  "keywords": ["mcp", "reading", "highlights", "kindle", "notes"]
+}

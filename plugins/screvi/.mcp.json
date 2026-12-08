@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "screvi": {
+      "type": "http",
+      "url": "https://api.screvi.com/mcp"
+    }
+  }
+}
