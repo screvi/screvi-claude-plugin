@@ -1,5 +1,7 @@
 # Screvi plugins for Claude Code
 
+[![Screvi MCP connector](https://glama.ai/mcp/connectors/com.screvi/screvi/badges/score.svg)](https://glama.ai/mcp/connectors/com.screvi/screvi)
+
 Connect Claude Code to [Screvi](https://screvi.com): your book highlights, saved articles, notes and tags in one place.
 
 ## Install
